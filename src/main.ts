@@ -7,6 +7,7 @@ import {
   getSettingWithDefault,
   initTokenRefreshLoop,
   setupErrorHandling,
+  setupSentry,
   setupTheme,
   signalReady,
 } from '@screenly/edge-apps'
@@ -16,6 +17,7 @@ import type { RuntimeState } from './auth'
 import { fetchViewData, renderView } from './render'
 
 document.addEventListener('DOMContentLoaded', async () => {
+  setupSentry('airtable-app')
   setupErrorHandling()
   setupTheme()
 
