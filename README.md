@@ -109,6 +109,7 @@ gh release create v26.10.0 --verify-tag --generate-notes --title v26.10.0
 | `override_locale`   | string | No       | Override the locale for date formatting (e.g. `en-US`, `fr`). Defaults to GPS-based detection.           |
 | `override_timezone` | string | No       | Override the timezone for date formatting (e.g. `America/New_York`). Defaults to GPS-based detection.    |
 | `refresh_interval`  | string | No       | How often (in seconds) to refresh Airtable data. Default: `30`                                           |
+| `sentry_dsn`        | secret | No       | Sentry DSN for error reporting (global setting). When empty, no errors are sent.                         |
 | `view_id`           | string | Yes      | Airtable view. Selected via dropdown in the Screenly dashboard. Supports grid and kanban views.          |
 
 ## Limitations
