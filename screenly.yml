@@ -62,6 +62,13 @@ settings:
         help_text: How often to refresh Airtable data. Defaults to 30 seconds.
         type: number
       schema_version: 1
+  sentry_dsn:
+    type: secret
+    title: Sentry DSN
+    optional: true
+    is_global: true
+    help_text: |
+      Enter your Sentry DSN to enable error tracking and monitoring.
   view_id:
     type: string
     title: View
